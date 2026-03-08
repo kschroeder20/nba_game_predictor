@@ -116,47 +116,6 @@ Features are calculated as **differentials** (home - away) across multiple rolli
 | 70%+ | 305 | 73.1% |
 | 80%+ | 139 | 78.4% |
 
-## Web Application (Optional)
-
-The project includes a full-stack web application for real-time predictions.
-
-### Backend (FastAPI)
-
-```bash
-cd backend
-pip install -r requirements.txt
-uvicorn app.main:app --reload
-```
-
-### Frontend (React)
-
-```bash
-cd frontend
-npm install
-npm run dev
-```
-
-### Docker
-
-```bash
-docker-compose up
-```
-
-- Backend: http://localhost:8000
-- Frontend: http://localhost:3000
-
-## Configuration
-
-Create a `.env` file in the backend directory:
-
-```env
-ODDS_API_KEY=your_api_key_here  # Optional: for live betting odds
-DATABASE_URL=sqlite:///./nba_predictions.db
-```
-
-## License
-
-This project is for educational purposes.
 
 ## Acknowledgments
 
