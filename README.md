@@ -121,4 +121,3 @@ Features are calculated as **differentials** (home - away) across multiple rolli
 
 - [Basketball Reference](https://www.basketball-reference.com/) for game data
 - [FiveThirtyEight](https://fivethirtyeight.com/) for Elo methodology inspiration
-- [The Odds API](https://the-odds-api.com/) for betting odds (optional)
